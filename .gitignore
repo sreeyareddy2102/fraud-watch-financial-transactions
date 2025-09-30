@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/ venv/ .env
+
+# Jupyter
+.ipynb_checkpoints/
+*.checkpoint.ipynb
+
+# Data & outputs (keep raw/private data out of git)
+data/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+outputs/
+reports/
+logs/
+tmp/
+checkpoints/
+
+# Models/artifacts
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# OS/IDE
+.DS_Store
+*.swp
+.vscode/
+.idea/
